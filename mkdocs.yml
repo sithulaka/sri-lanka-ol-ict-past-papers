@@ -1,0 +1,35 @@
+site_name: O/L ICT Past Papers by Lesson
+site_description: Sri Lanka G.C.E. O/L ICT past paper questions (2016-2025) sorted by textbook lesson
+repo_url: https://github.com/sithulaka/sri-lanka-ol-ict-past-papers
+theme:
+  name: material
+  features: [navigation.sections, navigation.top, navigation.instant, search.highlight, toc.follow]
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      primary: indigo
+      toggle: {icon: material/weather-sunny, name: Light mode}
+extra_css: [css/extra.css]
+markdown_extensions: [attr_list, md_in_html, admonition, toc]
+plugins: [search]
+nav:
+  - Home: index.md
+  - Grade 10:
+      - "Information and Communication Technology": lessons/G10-01.md
+      - "Fundamentals of a Computer System": lessons/G10-02.md
+      - "Data Representation Methods in the Computer System": lessons/G10-03.md
+      - "Logic Gates with Boolean Functions": lessons/G10-04.md
+      - "Operating Systems": lessons/G10-05.md
+      - "Word Processing": lessons/G10-06.md
+      - "Electronic Spreadsheet": lessons/G10-07.md
+      - "Electronic Presentations": lessons/G10-08.md
+      - "Database": lessons/G10-09.md
+  - Grade 11:
+      - "Programming": lessons/G11-01.md
+      - "System Development Life Cycle": lessons/G11-02.md
+      - "The Internet and the Electronic Mail": lessons/G11-03.md
+      - "Use of Multimedia": lessons/G11-04.md
+      - "Web Designing Using Multimedia": lessons/G11-05.md
+      - "Information and Communication Technology and Society": lessons/G11-06.md
